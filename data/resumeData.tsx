@@ -81,6 +81,7 @@ export const skills = {
         { name: 'Python', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
         { name: 'Numpy', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg' },
         { name: 'Pandas', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg' },
+        { name: 'FastAPI', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg' },
     ]
 };
 
@@ -138,19 +139,19 @@ export const education = [
     {
         institution: "Government Engineering College, Modasa",
         date: "2021 - 2025",
-        title: "B.E. in Information Technology",
+        title: "B.E. in Information Technology | 7.6 CGPA",
         details: []
     },
     {
         institution: "Royal Higher Secondary School, Dhoraji",
         date: "2021",
-        title: "12th Science (GSHSEB)",
+        title: "12th Science (GSHSEB) | 82.05%",
         details: []
     },
     {
         institution: "Lions Secondary School, Manavadar",
         date: "2019",
-        title: "10th (GSHSEB)",
+        title: "10th (GSHSEB) | 93.77%",
         details: []
     }
 ];
